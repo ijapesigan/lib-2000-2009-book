@@ -40,25 +40,43 @@ if (length(x = x) > 0) {
 }
 rm(x)
 # run tests
-lapply(
-  X = rproj$find_file(
-    "tests",
-    "testthat"
-  ),
-  FUN = function(x) {
-    x <- list.files(
-      path = x,
-      pattern = "\\.R$",
-      full.names = TRUE,
-      all.files = TRUE,
-      recursive = TRUE
-    )
-    if (length(x = x) > 0) {
-      lapply(
-        X = x,
-        FUN = source
+invisible(
+  x = lapply(
+    X = rproj$find_file(
+      "tests",
+      "testthat"
+    ),
+    FUN = function(x) {
+      x <- list.files(
+        path = x,
+        pattern = "\\.R$",
+        full.names = TRUE,
+        all.files = TRUE,
+        recursive = TRUE
       )
+      if (length(x = x) > 0) {
+        lapply(
+          X = x,
+          FUN = function(file) {
+            # a file-level skip (testthat::skip_on_cran() outside
+            # test_that()) skips that file, not the build
+            tryCatch(
+              expr = source(file = file),
+              skip = function(cond) {
+                message(
+                  paste0(
+                    "Skipped ",
+                    basename(path = file),
+                    ": ",
+                    conditionMessage(c = cond)
+                  )
+                )
+              }
+            )
+          }
+        )
+      }
     }
-  }
+  )
 )
 rm(rproj)
