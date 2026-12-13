@@ -1,7 +1,7 @@
 lib-2000-2009-book
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-12 16:45:33
+2026-12-13 04:29:50
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -230,6 +230,14 @@ Publications. <https://doi.org/10.4135/9781412984201>
 Hershberger, S. L., & Moskowitz, D. S. (2002). *Modeling intraindividual
 variability with repeated measures data: Methods and applications* (S.
 L. Hershberger & D. S. Moskowitz, Eds.). Psychology Press.
+
+</div>
+
+<div id="ref-Higham-2008" class="csl-entry">
+
+Higham, N. J. (2008). Matrix logarithm. In *Functions of matrices:
+Theory and computation* (pp. 269–286). Society for Industrial; Applied
+Mathematics. <https://doi.org/10.1137/1.9780898717778.ch11>
 
 </div>
 
