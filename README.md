@@ -1,7 +1,7 @@
 lib-2000-2009-book
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-13 04:39:28
+2026-12-18 00:20:21
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -319,6 +319,15 @@ young adults* (pp. 29–47). Kluwer Academic Publishers-Plenum Publishers.
 
 </div>
 
+<div id="ref-Mawhin-2005" class="csl-entry">
+
+Mawhin, J. (2005). Alexandr Mikhailovich Lyapunov, thesis on the
+stability of motion (1892). In I. Grattan-Guinness (Ed.), *Landmark
+writings in western mathematics 1640–1940* (pp. 664–676). Elsevier.
+<https://doi.org/10.1016/b978-044450871-3/50132-7>
+
+</div>
+
 <div id="ref-McKnight-McKnight-Sidani-etal-2007" class="csl-entry">
 
 McKnight, P. E., McKnight, K. M., Sidani, S., & Figueredo, A. J. (2007).
@@ -418,6 +427,13 @@ S*. Springer New York. <https://doi.org/10.1007/978-0-387-21706-2>
 Walls, T. A., & Schafer, J. L. (Eds.). (2006). *Models for intensive
 longitudinal data*. Oxford University Press.
 <https://doi.org/10.1093/acprof:oso/9780195173444.001.0001>
+
+</div>
+
+<div id="ref-Wooldridge-2002" class="csl-entry">
+
+Wooldridge, J. M. (2002). *Econometric analysis of cross section and
+panel data*. The MIT Press.
 
 </div>
 
